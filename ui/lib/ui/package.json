@@ -71,7 +71,7 @@
 	},
 	"scripts": {
 		"dev": "bash scripts/dev.sh",
-		"build": "vp build && npm run prepack",
+		"build": "vp build && svelte-kit sync && npm run prepack",
 		"preview": "vp preview",
 		"prepare": "svelte-kit sync || echo ''",
 		"prepack": "svelte-kit sync && svelte-package && publint",
